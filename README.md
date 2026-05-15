@@ -1,16 +1,14 @@
-## Hi there 👋
+# Natalia G Dorado
+Biomedical Engineer merging healthcare with data science and software architecture.
 
-<!--
-**nataliagdorado/nataliagdorado** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## 🛠️ Tech Stack & Tools
+* **Languages:** Python (Advanced), Java, SQL, R.
+* **Data & Machine Learning:** Keras, TensorFlow, Scikit-learn, Pandas, NumPy.
+* **Clinical Engineering:** fMRI Analysis, Signal Processing
+* **Database & Architecture:** SQL (JPA/JDBC), Expert Rule Engines (Drools)
+* **Web & data standards:** HTML, CSS, XML
 
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+* ### 📫 Connect with me
+* **LinkedIn:** [Natalia García Dorado](https://www.linkedin.com/in/nataliagdorado/)
+* **Email:** [nataliadoradogarcia@gmail.com](mailto:nataliadoradogarcia@gmail.com)
+* 📍 Based in Madrid, Spain.
